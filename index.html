@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>『いい人のまま、断る。』読者限定プレゼント | 大白</title>
+<meta name="description" content="『いい人のまま、断る。』の読者限定。基準を一行にするワークシートと、断りの型カード。書き込み式PDF2点を、LINEの友だち追加で無料でお渡しします。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="『いい人のまま、断る。』読者限定プレゼント">
+<meta property="og:description" content="基準を一行にするワークシートと、断りの型カード。書き込み式PDF2点を無料でお渡しします。">
+<meta name="theme-color" content="#1f3a5f">
+<!--
+  【公開前に編集する箇所】
+  本文中の「要記入」と書かれた黄色の枠が、未確定の箇所です。
+  1. PDFの届け方(受け取りの流れ 2番)
+  2. QRコードの画像(登録セクション)
+  3. 配信の内容と頻度(よくある質問)
+  4. プライバシーポリシーへのリンク(よくある質問・フッター)
+  5. パソコンやLINEがない場合の受け取り方(よくある質問)
+  編集が終わったら、CSSの .todo のブロックごと削除しても構いません。
+  LINEのリンクを変更する場合は、このファイル内の https://lin.ee/qGjhULg を全て置き換えてください。
+-->
+<style>
+:root {
+  --ink: #17263a;
+  --ink-soft: #46566b;
+  --navy: #1f3a5f;
+  --paper: #f3f6f9;
+  --card: #ffffff;
+  --line: #b9c6d6;
+  --rule: #8fa3ba;
+  --accent: #06c755;
+  --accent-ink: #0b2433;
+  --notice: #fff4e0;
+  --notice-line: #d9a441;
+  --todo-bg: #fff8b8;
+  --todo-line: #c9a800;
+  --shadow: 0 1px 0 rgba(31,58,95,.08), 0 8px 24px rgba(31,58,95,.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e7edf5;
+    --ink-soft: #a9b7c8;
+    --navy: #9fc0ea;
+    --paper: #0f1824;
+    --card: #17222f;
+    --line: #34465c;
+    --rule: #4b627c;
+    --accent: #06c755;
+    --accent-ink: #0b2433;
+    --notice: #2a2314;
+    --notice-line: #8a6a22;
+    --todo-bg: #3a3500;
+    --todo-line: #9c8a00;
+    --shadow: none;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.95;
+  line-break: strict;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+section { padding: 44px 0 8px; }
+h1, h2, h3 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Hiragino Sans", serif;
+  color: var(--navy);
+  line-height: 1.5;
+  font-weight: 700;
+  margin: 0;
+  word-break: auto-phrase;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(26px, 7vw, 36px); letter-spacing: .02em; }
+h2 { font-size: clamp(21px, 5.2vw, 26px); padding-bottom: 10px; border-bottom: 2px solid var(--navy); margin-bottom: 20px; }
+h3 { font-size: 19px; margin-bottom: 6px; }
+p { margin: 0 0 1.1em; }
+a { color: var(--navy); }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; border-radius: 4px; }
+
+/* hero */
+.hero { padding-top: 36px; }
+.badge { display: inline-block; font-size: 13px; color: var(--navy); border: 1px solid var(--navy); border-radius: 999px; padding: 1px 14px; margin-bottom: 18px; line-height: 1.8; }
+.hero .sub { color: var(--ink-soft); margin-top: 18px; }
+.sheet { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 14px 18px 8px; margin: 26px 0 8px; box-shadow: var(--shadow); }
+.sheet .q { font-size: 13px; color: var(--ink-soft); margin: 0; line-height: 1.7; }
+.sheet .rule { height: 34px; border-bottom: 1px solid var(--rule); }
+.sheet .cap { font-size: 12px; color: var(--ink-soft); text-align: right; margin: 6px 0 0; }
+
+/* button */
+.btn { display: block; text-align: center; text-decoration: none; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 18px; line-height: 1.4; padding: 17px 20px; border-radius: 10px; margin: 22px 0 8px; box-shadow: 0 2px 0 rgba(0,0,0,.18); }
+.btn:hover { filter: brightness(1.05); }
+.btn:active { transform: translateY(1px); box-shadow: none; }
+.btn-note { font-size: 13.5px; color: var(--ink-soft); text-align: center; margin: 0 0 8px; line-height: 1.7; }
+
+/* bonus cards */
+.bonus { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--navy); border-radius: 6px; padding: 20px 20px 8px; margin: 0 0 22px; box-shadow: var(--shadow); }
+.bonus .spec { font-size: 14px; color: var(--ink-soft); margin: 0 0 14px; }
+.bonus dl { margin: 0 0 8px; }
+.bonus dt { font-weight: 700; color: var(--navy); font-size: 14.5px; margin-top: 12px; }
+.bonus dd { margin: 2px 0 0; }
+.both { background: var(--card); border: 1px dashed var(--rule); border-radius: 6px; padding: 16px 20px 6px; margin: 0 0 8px; }
+.both h3 { font-size: 17px; }
+
+/* steps */
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 8px; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 14px 46px; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 2px; width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: var(--paper); font-weight: 700; text-align: center; line-height: 30px; font-size: 15px; }
+
+/* author */
+.sign { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 22px; }
+.sign .name { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; font-size: 20px; font-weight: 700; color: var(--navy); margin: 0 0 4px; }
+.sign p { font-size: 14.5px; color: var(--ink-soft); margin: 0 0 4px; line-height: 1.8; }
+
+/* notice */
+.notice { background: var(--notice); border: 1px solid var(--notice-line); border-radius: 6px; padding: 18px 20px 6px; }
+.notice h2 { border-bottom: none; padding-bottom: 0; margin-bottom: 10px; font-size: 19px; }
+
+/* faq */
+details { background: var(--card); border: 1px solid var(--line); border-radius: 6px; margin: 0 0 10px; }
+summary { cursor: pointer; padding: 14px 44px 14px 16px; font-weight: 700; list-style: none; position: relative; line-height: 1.7; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 16px; top: 12px; font-size: 22px; color: var(--navy); line-height: 1.4; }
+details[open] summary::after { content: "−"; }
+details .a { padding: 0 16px 6px; color: var(--ink); }
+
+/* todo */
+.todo { background: var(--todo-bg); border: 2px dashed var(--todo-line); border-radius: 6px; padding: 8px 12px; margin: 0 0 1.1em; font-size: 14px; line-height: 1.7; }
+
+/* closing and footer */
+.closing { text-align: left; }
+.closing p { font-size: 17px; }
+footer { padding: 36px 0 12px; font-size: 13px; color: var(--ink-soft); }
+footer p { margin: 0 0 6px; line-height: 1.8; }
+
+/* sticky bar (mobile) */
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--paper); border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 10; }
+.bar .btn { margin: 0; padding: 13px 16px; font-size: 16.5px; max-width: 680px; margin-left: auto; margin-right: auto; }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .bar { display: none; }
+  section { padding-top: 56px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">『いい人のまま、断る。』読者限定</span>
+    <h1>読むだけで終わらせない。<wbr>基準を一行にして、<wbr>今週一度だけ<wbr>断ってみる。</h1>
+    <p class="sub">『いい人のまま、断る。』をお読みくださったあなたへ。本書の内容を、書き込める2つのPDFにしました。LINEの友だち追加で、無料でお受け取りください。</p>
+    <div class="sheet" aria-hidden="true">
+      <p class="q">こういうときは断る、という基準</p>
+      <div class="rule"></div>
+      <div class="rule"></div>
+      <p class="cap">特典1のワークシートの一部</p>
+    </div>
+    <a class="btn" href="https://lin.ee/qGjhULg" rel="noopener">LINEで無料で受け取る</a>
+    <p class="btn-note">友だち追加は無料です。</p>
+  </div>
+</header>
+
+<main>
+
+<section id="bonus">
+  <div class="wrap">
+    <h2>🎁 無料プレゼント：書き込み式PDF 2点</h2>
+
+    <article class="bonus">
+      <h3>特典1　基準を一行にするワークシート</h3>
+      <p class="spec">A4・2ページ</p>
+      <dl>
+        <dt>内容</dt>
+        <dd>第3章の3つの型(お金、容量、考え方)ごとに、自分の基準を下書きします。そこから、今週使う基準を一行にまとめます。点検の4項目、今週の使用記録欄、受け取る基準を書く欄もあります。</dd>
+        <dt>価値</dt>
+        <dd>基準を決めるのは、頼まれる前の今です。本を閉じる前に、自分の基準を一行にして手元に残せます。</dd>
+        <dt>効果</dt>
+        <dd>気分や空気で引き受ける場面が減り、断る理由を、条件で言える状態に近づきます。</dd>
+      </dl>
+    </article>
+
+    <article class="bonus">
+      <h3>特典2　断りの型カード</h3>
+      <p class="spec">A4・4ページ</p>
+      <dl>
+        <dt>内容</dt>
+        <dd>第4章の5つの型を、使う場面、言い方、避けたいこと、の順に1枚ずつまとめています。断る前の3つの問いと、職場、友人、家族、誘い・営業の場面ごとに、自分の一文を作る欄もあります。</dd>
+        <dt>価値</dt>
+        <dd>スマホに保存しておけば、頼みごとをされた場面で、数秒で見返せます。</dd>
+        <dt>効果</dt>
+        <dd>言い方に迷って、つい引き受けてしまう場面が減ります。</dd>
+      </dl>
+    </article>
+
+    <div class="both">
+      <h3>2つを合わせると</h3>
+      <p>特典1で基準を一行にし、特典2で自分の一文を作ります。終章でお伝えした二つの行動、基準を一行にして手元に残すことと、今週中に一度だけ礼儀正しく断ってみることを、そのまま始められます。</p>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <h2>受け取りの流れ</h2>
+    <ol class="steps">
+      <li>下のボタンから、LINEの友だち追加をします。</li>
+      <li>
+        <span class="todo" style="display:block;margin:0;">【要記入】PDFが届く方法を、実際の設定に合わせて書いてください。例：トークにPDFのリンクが届きます。</span>
+      </li>
+      <li>基準を一行にして、今週一度だけ使ってみます。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="author">
+  <div class="wrap">
+    <h2>なぜこの特典を無料で提供するのか</h2>
+    <p>本を読んで、なるほどと思っても、断れない自分は、すぐには変わりません。基準は、頼まれる前の平時に決めておくものです。だからこそ、本を閉じる前に、自分の基準を一行にするところまで、お手伝いしたいと考えました。</p>
+    <p>私は、無理に外向的にならなくても、人間関係で損をしない方法を発信しています。断れない人も同じです。性格を変える必要はありません。基準を持てば、優しいまま断れるようになります。本書は、そのために書きました。</p>
+    <p>特典は、読んで終わりにならないための道具です。書き込む。一度使ってみる。それだけで、本の内容は、あなたの行動に変わります。</p>
+    <div class="sign">
+      <p class="name">大白</p>
+      <p>著書：『愛されるずるい頼み方』ほか</p>
+      <p>Kindleの複数のカテゴリーで1位を獲得</p>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <h2>今すぐ無料で受け取る</h2>
+    <a class="btn" href="https://lin.ee/qGjhULg" rel="noopener">LINEで友だち追加する</a>
+    <p class="btn-note">友だち追加は無料です。配信が不要になったときは、LINEでブロックすれば、いつでも止められます。</p>
+    <p class="todo">【要記入】パソコンでご覧の方向けに、友だち追加のQRコード画像を設置してください。例：&lt;img src="qr.png" alt="LINE友だち追加のQRコード" width="160" height="160"&gt;。設置しない場合は、この枠を削除してください。</p>
+  </div>
+</section>
+
+<section id="notice">
+  <div class="wrap">
+    <div class="notice">
+      <h2>⚠️ 重要なお知らせ</h2>
+      <p>この特典に、配布期限は設けていません。ただし、予告なく配布を終了することがあります。終了の時期は、現時点では決まっていません。</p>
+      <p>基準は、次に頼みごとをされる前に決めておくものです。頼まれてから考えると、目の前の相手の表情や場の空気に、判断を持っていかれます。受け取れるうちに受け取って、先に一行を書いておいてください。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+
+    <details>
+      <summary>本当に無料ですか？</summary>
+      <div class="a"><p>はい。友だち追加に費用はかかりません。</p></div>
+    </details>
+
+    <details>
+      <summary>LINEをあまり使っていないのですが、受け取れますか？</summary>
+      <div class="a">
+        <p>LINEのアカウントが必要です。</p>
+        <p class="todo">【要記入】アカウントがない場合や、パソコンでの受け取り方を、実際の設定に合わせて書いてください。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>本をまだ読み終えていなくても、受け取れますか？</summary>
+      <div class="a"><p>はい。序章を読んだ後でも使えます。基準を決めるワークは第3章、断りの型は第4章に対応しています。</p></div>
+    </details>
+
+    <details>
+      <summary>印刷できますか？</summary>
+      <div class="a"><p>A4サイズのPDFです。印刷しても、スマホやタブレットでそのまま見ても使えます。書き込みは、印刷するか、PDFの編集アプリをご利用ください。</p></div>
+    </details>
+
+    <details>
+      <summary>配信は止められますか？</summary>
+      <div class="a"><p>はい。LINEでブロックしていただければ、配信は届かなくなります。</p></div>
+    </details>
+
+    <details>
+      <summary>友だち追加すると、どんな配信がありますか？</summary>
+      <div class="a"><p class="todo">【要記入】配信の内容と頻度を、実際の予定に合わせて書いてください。</p></div>
+    </details>
+
+    <details>
+      <summary>登録した情報は、どう扱われますか？</summary>
+      <div class="a"><p class="todo">【要記入】プライバシーポリシーへのリンクと、情報の使い道を書いてください。</p></div>
+    </details>
+  </div>
+</section>
+
+<section id="closing" class="closing">
+  <div class="wrap">
+    <h2>基準を一行にして、今週一度だけ</h2>
+    <p>断れなかった後のモヤモヤは、基準を一つ持つだけで、少しずつ小さくなります。本を読み終えた今が、いちばん動きやすいタイミングです。基準を一行にして、今週、一度だけ断ってみてください。</p>
+    <a class="btn" href="https://lin.ee/qGjhULg" rel="noopener">LINEで友だち追加する</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>『いい人のまま、断る。』読者限定ページ　著者：大白</p>
+    <p class="todo">【要記入】プライバシーポリシーなどへのリンクを、必要に応じてここに置いてください。</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn" href="https://lin.ee/qGjhULg" rel="noopener">LINEで無料で受け取る</a>
+</div>
+
+</body>
+</html>
