@@ -9,17 +9,6 @@
 <meta property="og:title" content="『いい人のまま、断る。』読者限定プレゼント">
 <meta property="og:description" content="基準を一行にするワークシートと、断りの型カード。書き込み式PDF2点を無料でお渡しします。">
 <meta name="theme-color" content="#1f3a5f">
-<!--
-  【公開前に編集する箇所】
-  本文中の「要記入」と書かれた黄色の枠が、未確定の箇所です。
-  1. PDFの届け方(受け取りの流れ 2番)
-  2. QRコードの画像(登録セクション)
-  3. 配信の内容と頻度(よくある質問)
-  4. プライバシーポリシーへのリンク(よくある質問・フッター)
-  5. パソコンやLINEがない場合の受け取り方(よくある質問)
-  編集が終わったら、CSSの .todo のブロックごと削除しても構いません。
-  LINEのリンクを変更する場合は、このファイル内の https://lin.ee/qGjhULg を全て置き換えてください。
--->
 <style>
 :root {
   --ink: #17263a;
@@ -33,8 +22,6 @@
   --accent-ink: #0b2433;
   --notice: #fff4e0;
   --notice-line: #d9a441;
-  --todo-bg: #fff8b8;
-  --todo-line: #c9a800;
   --shadow: 0 1px 0 rgba(31,58,95,.08), 0 8px 24px rgba(31,58,95,.07);
 }
 @media (prefers-color-scheme: dark) {
@@ -50,8 +37,6 @@
     --accent-ink: #0b2433;
     --notice: #2a2314;
     --notice-line: #8a6a22;
-    --todo-bg: #3a3500;
-    --todo-line: #9c8a00;
     --shadow: none;
   }
 }
@@ -131,9 +116,6 @@ summary::after { content: "+"; position: absolute; right: 16px; top: 12px; font-
 details[open] summary::after { content: "−"; }
 details .a { padding: 0 16px 6px; color: var(--ink); }
 
-/* todo */
-.todo { background: var(--todo-bg); border: 2px dashed var(--todo-line); border-radius: 6px; padding: 8px 12px; margin: 0 0 1.1em; font-size: 14px; line-height: 1.7; }
-
 /* closing and footer */
 .closing { text-align: left; }
 .closing p { font-size: 17px; }
@@ -212,9 +194,7 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
     <h2>受け取りの流れ</h2>
     <ol class="steps">
       <li>下のボタンから、LINEの友だち追加をします。</li>
-      <li>
-        <span class="todo" style="display:block;margin:0;">【要記入】PDFが届く方法を、実際の設定に合わせて書いてください。例：トークにPDFのリンクが届きます。</span>
-      </li>
+      <li>LINEに届く案内から、PDFを受け取ります。</li>
       <li>基準を一行にして、今週一度だけ使ってみます。</li>
     </ol>
   </div>
@@ -239,7 +219,6 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
     <h2>今すぐ無料で受け取る</h2>
     <a class="btn" href="https://lin.ee/qGjhULg" rel="noopener">LINEで友だち追加する</a>
     <p class="btn-note">友だち追加は無料です。配信が不要になったときは、LINEでブロックすれば、いつでも止められます。</p>
-    <p class="todo">【要記入】パソコンでご覧の方向けに、友だち追加のQRコード画像を設置してください。例：&lt;img src="qr.png" alt="LINE友だち追加のQRコード" width="160" height="160"&gt;。設置しない場合は、この枠を削除してください。</p>
   </div>
 </section>
 
@@ -266,7 +245,6 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
       <summary>LINEをあまり使っていないのですが、受け取れますか？</summary>
       <div class="a">
         <p>LINEのアカウントが必要です。</p>
-        <p class="todo">【要記入】アカウントがない場合や、パソコンでの受け取り方を、実際の設定に合わせて書いてください。</p>
       </div>
     </details>
 
@@ -284,16 +262,6 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
       <summary>配信は止められますか？</summary>
       <div class="a"><p>はい。LINEでブロックしていただければ、配信は届かなくなります。</p></div>
     </details>
-
-    <details>
-      <summary>友だち追加すると、どんな配信がありますか？</summary>
-      <div class="a"><p class="todo">【要記入】配信の内容と頻度を、実際の予定に合わせて書いてください。</p></div>
-    </details>
-
-    <details>
-      <summary>登録した情報は、どう扱われますか？</summary>
-      <div class="a"><p class="todo">【要記入】プライバシーポリシーへのリンクと、情報の使い道を書いてください。</p></div>
-    </details>
   </div>
 </section>
 
@@ -310,7 +278,6 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
 <footer>
   <div class="wrap">
     <p>『いい人のまま、断る。』読者限定ページ　著者：大白</p>
-    <p class="todo">【要記入】プライバシーポリシーなどへのリンクを、必要に応じてここに置いてください。</p>
   </div>
 </footer>
 
